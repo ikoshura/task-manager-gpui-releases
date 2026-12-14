@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ikoshura.github.io/task-manager-gpui/sitemap.xml

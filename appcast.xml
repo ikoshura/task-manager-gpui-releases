@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Task Manager</title>
+        <item>
+            <title>0.1.1</title>
+            <pubDate>Tue, 15 Dec 2026 03:14:28 +0700</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/ikoshura/task-manager-gpui/releases/download/v0.1.1/Task-Manager-0.1.1.dmg" length="7089030" type="application/octet-stream" sparkle:edSignature="pBHXiXNPUriZW7K+tZ3TcMQBlwctA0mbc1DxcN+oaVbce5KAVjEiksXvOXZujjg+ldtmEE5hlp6ssPVrkuvrDg=="/>
+        </item>
+    </channel>
+</rss>

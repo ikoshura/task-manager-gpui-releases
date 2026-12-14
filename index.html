@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b0c" />
+
+    <title>Task Manager: a native task manager for macOS</title>
+    <meta
+      name="description"
+      content="A native macOS task manager. Live CPU, memory, disk, network and GPU for every process, plus performance charts, startup apps and services."
+    />
+    <meta property="og:title" content="Task Manager: a native task manager for macOS" />
+    <meta
+      property="og:description"
+      content="A native macOS task manager. Live CPU, memory, disk, network and GPU for every process."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://ikoshura.github.io/task-manager-gpui/images/og.jpg" />
+
+    <link rel="icon" type="image/png" href="images/app-icon.png" />
+    <link rel="apple-touch-icon" href="images/app-icon.png" />
+    <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="site-header__inner">
+        <a class="site-header__brand" href="./">
+          <img src="images/app-icon.png" width="28" height="28" alt="" />
+          <span>Task Manager</span>
+        </a>
+      </div>
+    </header>
+
+    <main>
+      <header class="hero">
+        <div class="hero__inner">
+          <h1>Task Manager</h1>
+          <p class="tagline">A <strong>native</strong> task manager for macOS.</p>
+          <div class="hero-actions">
+            <a class="button" href="Task-Manager-0.1.1.dmg" download>Download beta</a>
+          </div>
+          <p class="note">Version 0.1.1 beta. Requires macOS 14 or later.</p>
+        </div>
+      </header>
+
+      <figure class="shot">
+        <img
+          src="images/screenshot.webp"
+          alt="Task Manager window showing the process list with CPU, memory, disk and network columns"
+        />
+      </figure>
+
+      <section class="highlights">
+        <div class="highlights__inner">
+          <div class="highlight">
+            <h2>Made for macOS.</h2>
+            <p>
+              Native window, native traffic lights, native menus and system icons. The sidebar
+              collapses to a rail, and the window follows your accent color.
+            </p>
+          </div>
+          <div class="highlight">
+            <h2>Every metric in one place.</h2>
+            <p>
+              Live CPU, memory, disk, network and GPU for each process. Search, sort, group, and
+              act on a process without leaving the window.
+            </p>
+          </div>
+          <div class="highlight">
+            <h2>Small and fast.</h2>
+            <p>One small native app. No browser engine, no runtime to install.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="features">
+        <h2>Features</h2>
+        <div class="prose">
+          <ul>
+            <li>Processes view with live CPU, memory, disk, network and GPU columns.</li>
+            <li>Search, sorting, selection, grouping and process actions.</li>
+            <li>Performance view with CPU, memory, disk and network charts, plus hardware summaries.</li>
+            <li>Startup Apps, Users, Details and Services views.</li>
+            <li>Keyboard navigation, accent colors, and light or dark appearance.</li>
+            <li>Sidebar selection as a rounded pill, or a native Liquid Glass pill on macOS 26.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <p class="site-footer__note">&copy; 2026 ikoshura. Not affiliated with Apple or Microsoft.</p>
+      </div>
+    </footer>
+  </body>
+</html>
