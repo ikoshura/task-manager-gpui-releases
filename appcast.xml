@@ -3,12 +3,12 @@
     <channel>
         <title>Task Manager</title>
         <item>
-            <title>0.1.6</title>
-            <pubDate>Tue, 15 Dec 2026 15:24:23 +0700</pubDate>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+            <title>0.1.7</title>
+            <pubDate>Tue, 15 Dec 2026 15:32:56 +0700</pubDate>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>0.1.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/ikoshura/task-manager-gpui-releases/releases/download/v0.1.6/Task-Manager-0.1.6.dmg" length="7127923" type="application/octet-stream" sparkle:edSignature="vMHMQ2QQyoAjmW76yNMXSIGETGA4uBShpOgd2Aue1nVRcqOf7PpNmnqHsjtJrCi496WPi5W9nUUfaeRXndmMAg=="/>
+            <enclosure url="https://github.com/ikoshura/task-manager-gpui-releases/releases/download/v0.1.7/Task-Manager-0.1.7.dmg" length="7127056" type="application/octet-stream" sparkle:edSignature="VqBlp5a0x+w8S+/fcyqCCJe4oWg99tMhWKljTxu4Kskz9eRGMn/JLv2tO1yinfpRuf2Dizki5ItOCcAq7ChOCw=="/>
         </item>
     </channel>
 </rss>

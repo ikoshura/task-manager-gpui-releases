@@ -8,12 +8,12 @@
     <title>Task Manager: a native task manager for macOS</title>
     <meta
       name="description"
-      content="A native macOS task manager. Live CPU, memory, disk, network and GPU for every process, plus performance charts, startup apps and services."
+      content="A native macOS task manager built with GPUI. Live CPU, memory, disk, network and GPU for every process, plus performance charts, startup apps and services."
     />
     <meta property="og:title" content="Task Manager: a native task manager for macOS" />
     <meta
       property="og:description"
-      content="A native macOS task manager. Live CPU, memory, disk, network and GPU for every process."
+      content="A native macOS task manager built with GPUI. Live CPU, memory, disk, network and GPU for every process."
     />
     <meta property="og:type" content="website" />
     <meta property="og:image" content="https://ikoshura.github.io/task-manager-gpui-releases/images/og.jpg" />
@@ -35,12 +35,21 @@
     <main>
       <header class="hero">
         <div class="hero__inner">
+          <img
+            class="hero__icon"
+            src="images/app-icon.png"
+            width="76"
+            height="76"
+            alt="Task Manager app icon"
+          />
           <h1>Task Manager</h1>
-          <p class="tagline">A <strong>native</strong> task manager for macOS.</p>
+          <p class="tagline">
+            A <strong>native</strong> task manager for macOS, built with GPUI and really fast.
+          </p>
           <div class="hero-actions">
-            <a class="button" href="https://github.com/ikoshura/task-manager-gpui-releases/releases/download/v0.1.4/Task-Manager-0.1.4.dmg">Download beta</a>
+            <a class="button" href="https://github.com/ikoshura/task-manager-gpui-releases/releases/download/v0.1.7/Task-Manager-0.1.7.dmg">Download beta</a>
           </div>
-          <p class="note">Version 0.1.4 beta. Requires macOS 14 or later.</p>
+          <p class="note">Version 0.1.7 beta. Requires macOS 14 or later.</p>
           <p class="note">Signed and notarized by Apple.</p>
         </div>
       </header>
@@ -70,7 +79,10 @@
           </div>
           <div class="highlight">
             <h2>Small and fast.</h2>
-            <p>One small native app. No browser engine, no runtime to install.</p>
+            <p>
+              Built with Rust and GPUI, it opens instantly and stays smooth. No browser engine,
+              no runtime to install.
+            </p>
           </div>
         </div>
       </section>
@@ -83,7 +95,7 @@
             <li>Search, sorting, selection, grouping and process actions.</li>
             <li>Performance view with CPU, memory, disk and network charts, plus hardware summaries.</li>
             <li>Startup Apps, Users, Details and Services views.</li>
-            <li>Keyboard navigation, accent colors, and light or dark appearance.</li>
+            <li>Keyboard navigation, accent colors (including following macOS), and light or dark appearance.</li>
             <li>Sidebar selection as a rounded pill, or a native Liquid Glass pill on macOS 26.</li>
           </ul>
         </div>

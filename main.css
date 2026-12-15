@@ -73,6 +73,15 @@ a {
   margin: 0 auto;
 }
 
+.hero__icon {
+  display: block;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 22px;
+  border-radius: 17px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
 .hero h1 {
   font-size: 3.25rem;
   margin: 0 0 10px;
@@ -200,6 +209,12 @@ a {
 @media (max-width: 640px) {
   .hero {
     padding: 56px 20px 32px;
+  }
+
+  .hero__icon {
+    width: 64px;
+    height: 64px;
+    margin-bottom: 18px;
   }
 
   .hero h1 {
