@@ -75,11 +75,13 @@ a {
 
 .hero__icon {
   display: block;
-  width: 76px;
-  height: 76px;
-  margin: 0 auto 22px;
-  border-radius: 17px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  width: 128px;
+  height: 128px;
+  margin: 0 auto 12px;
+  border-radius: 28px;
+  filter:
+    drop-shadow(0 8px 18px rgba(0, 0, 0, 0.5))
+    drop-shadow(0 0 16px rgba(10, 132, 255, 0.45));
 }
 
 .hero h1 {
@@ -212,9 +214,9 @@ a {
   }
 
   .hero__icon {
-    width: 64px;
-    height: 64px;
-    margin-bottom: 18px;
+    width: 96px;
+    height: 96px;
+    margin-bottom: 10px;
   }
 
   .hero h1 {
